@@ -1,0 +1,13 @@
+.DS_Store
+/build/
+*.o
+*.app/
+*.xcuserstate
+*.zip
+*.dmg
+helper/pin.h
+Applications.json
+*.p12
+*.mobileprovision
+.env
+.env.*
